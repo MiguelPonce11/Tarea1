@@ -1,7 +1,7 @@
 # Estructuras de Datos: Stack, Queue y Ordered Table (Python)
 
 ## Requisitos
-- Python >= 3.9 (se probó con 3.11)
+- Python >= Versión 3.9 o 3.11
 - No requiere dependencias externas.
 
 ## Estructura del repo
@@ -81,6 +81,3 @@ print(list(t.items()))  # [("a", 1), ("b", 2), ("c", 3)]
 t.move_to_end("a")
 print(list(t.items()))  # [("b", 2), ("c", 3), ("a", 1)]
 ```
-
-## Licencia
-MIT
